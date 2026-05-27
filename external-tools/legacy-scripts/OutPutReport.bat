@@ -1,0 +1,1 @@
+minidump_stackwalk *.dmp ./symbols > report.txt

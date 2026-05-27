@@ -1,0 +1,1 @@
+dump_syms.exe libMOCTS_arm64-v8a.so>libMOCTS_arm64-v8a.so.sym
